@@ -5,6 +5,21 @@
 > **创作者 / Creator**：卡门线的落日 / Karman Line's sunset
 
 ---
+## 直接下载 Windows 可执行文件（无需 Python）
+
+**下载、双击、即用** – 已内嵌 OCR 模型，无需安装任何依赖。
+
+**[下载 Aerospace_Telemetry_OCR_Tool.exe (v2.1.0, 112 MB)](https://github.com/KarmanLine630/SpaceX-Live-Realtime-Telemetry-OCR/releases/latest)**
+
+*首次启动需等待 1‑2 秒初始化 OCR 模型。
+## Direct Download for Windows (No Python required)
+
+**Just download, double-click, and run** – the executable bundles everything including the OCR model.
+
+ **[Download Aerospace_Telemetry_OCR_Tool.exe (v2.1.0, 112 MB)](https://github.com/KarmanLine630/SpaceX-Live-Realtime-Telemetry-OCR/releases/latest)**
+
+*First launch may take 1‑2 seconds to initialize the OCR model.
+
 
 ## 目录 / Table of Contents
 
